@@ -4,7 +4,7 @@
 
 - The Quiz Game is an interactive web application developed using HTML, CSS, and JavaScript. It provides users with an engaging quiz experience through multiple-choice questions and instant score tracking.
 
-##Features
+## Features
 
 - Interactive quiz interface
 - Multiple-choice questions
